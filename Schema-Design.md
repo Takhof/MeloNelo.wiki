@@ -12,7 +12,8 @@ Table performers {
     pricehour int
     created_at timestamp [not null] [default current timestamp]
     updated_at timestamp [not null] [default current timestamp]
-}
+    description string(500)
+} 
 ```
 
 # Users Table
