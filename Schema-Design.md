@@ -33,3 +33,5 @@ Table performance {
     performance_id [ref: - owners.id, not null]
     remaining_goal int
     goal_met boolean
+}
+```
